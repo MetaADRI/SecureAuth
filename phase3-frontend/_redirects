@@ -1,2 +1,1 @@
-# Netlify API proxy — forward /api/* to Render backend
-/api/*  https://secureauth-aimz.onrender.com/api/:splat  200
+# Cloudflare Pages: no external proxy redirects (use Pages Function /functions/api).
